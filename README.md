@@ -1,0 +1,14 @@
+# FC_FamicomWars_TWCHT
+FC ファミコンウォーズ Famicom Wars FC大戰 中文版
+
+請直接套用在原版 ROM,
+本檔不含遊戲 ROM,原版請自行準備。
+
+<img width="1262" height="1181" alt="螢幕擷取畫面 2026-12-28 173344" src="https://github.com/user-attachments/assets/6747ea1a-672a-4386-a8e0-b811d649e585" />
+<img width="1252" height="1181" alt="螢幕擷取畫面 2026-12-28 173402" src="https://github.com/user-attachments/assets/e462fe53-72a1-42a5-a601-64a7efd8fb58" />
+<img width="1255" height="1172" alt="螢幕擷取畫面 2026-12-28 173415" src="https://github.com/user-attachments/assets/94b8e876-a947-4b5d-8a35-38e95baf2daa" />
+<img width="1257" height="1176" alt="螢幕擷取畫面 2026-12-28 173457" src="https://github.com/user-attachments/assets/fe93a898-2372-4cd3-aed2-51de275dfe0f" />
+<img width="1267" height="1180" alt="螢幕擷取畫面 2026-12-28 173659" src="https://github.com/user-attachments/assets/e03aeefc-a2bf-498c-9510-6746c569c183" />
+<img width="1252" height="1167" alt="螢幕擷取畫面 2026-12-28 173614" src="https://github.com/user-attachments/assets/4c92f6c6-7a0a-4bf8-a0e4-f7fbcf314da8" />
+<img width="1262" height="1172" alt="螢幕擷取畫面 2026-12-28 173524" src="https://github.com/user-attachments/assets/42ca4383-5643-49dc-a682-21c1a0ed6b54" />
+

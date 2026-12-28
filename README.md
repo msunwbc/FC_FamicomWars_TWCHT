@@ -11,4 +11,5 @@ FC ファミコンウォーズ Famicom Wars FC大戰 中文版<br>
 <img width="500" height="480" alt="螢幕擷取畫面 2026-12-28 173659" src="https://github.com/user-attachments/assets/e03aeefc-a2bf-498c-9510-6746c569c183" /><br>
 <img width="500" height="480" alt="螢幕擷取畫面 2026-12-28 173614" src="https://github.com/user-attachments/assets/4c92f6c6-7a0a-4bf8-a0e4-f7fbcf314da8" /><br>
 <img width="500" height="480" alt="螢幕擷取畫面 2026-12-28 173524" src="https://github.com/user-attachments/assets/42ca4383-5643-49dc-a682-21c1a0ed6b54" /><br>
+<img width="500" height="480" alt="螢幕擷取畫面 2026-12-28 174430" src="https://github.com/user-attachments/assets/23c79c52-1eb1-4143-a92a-57c0b137ce22" /><br>
 
